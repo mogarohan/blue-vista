@@ -1,26 +1,59 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Yahan hum Tailwind v4 ke naye tareeqe se colors aur fonts add kar rahe hain */
+@theme {
+  --color-primary: #002559;
+  --color-primary-container: #053a81;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #83a7f4;
+  --color-secondary: #36637f;
+  --color-secondary-container: #b0ddfd;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #35627d;
+  --color-tertiary: #745b00;
+  --color-tertiary-fixed: #ffe08b;
+  --color-on-tertiary-fixed: #241a00;
+  --color-surface: #f9f9ff;
+  --color-on-surface: #191c20;
+  --color-surface-variant: #e1e2e9;
+  --color-on-surface-variant: #434751;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f2f3fa;
+  --color-surface-container: #ededf4;
+  --color-surface-container-high: #e7e8ef;
+  --color-surface-container-highest: #e1e2e9;
+  --color-outline: #747782;
+
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Space Grotesk", sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+}
+
+/* Material Symbols Configuration */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Custom Effects */
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #002559 0%, #053a81 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
